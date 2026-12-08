@@ -1,0 +1,6 @@
+# Preserve copied code and resource bytes.
+* -text
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+requirements-assets.txt text eol=lf

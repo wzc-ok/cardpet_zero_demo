@@ -1,0 +1,7 @@
+{
+  "package_name": "cardpet-zero",
+  "version": "0.3.0",
+  "app_name": "CardPet Zero",
+  "bin_name": "cardpet_zero",
+  "description": "Offline dog, cat and Hugo companion for CardputerZero"
+}

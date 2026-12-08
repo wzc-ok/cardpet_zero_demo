@@ -1,0 +1,31 @@
+# Local dependencies, builds and tools
+/.cache/
+/.upstream-template/
+/build/
+/dist/
+/.venv/
+/.venv-assets/
+/.vscode/
+/.idea/
+__pycache__/
+*.py[cod]
+*.log
+/pet_state_smoke
+/pet_state_smoke.exe
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/Makefile
+/CMakeUserPresets.json
+# Local saved state and credentials
+save.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+# Generated alternative layouts: keep the required base layout input.
+/assets/images/previews/hugo/layouts/*
+!/assets/images/previews/hugo/layouts/02-hugo-wide-stage.png
