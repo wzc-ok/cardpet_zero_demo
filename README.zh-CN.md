@@ -8,9 +8,9 @@
 
 ![Hugo 桌面预览](assets/images/screenshots/hugo-v030-idle.png)
 
-| 小狗 | 小猫 | 宠物选择 |
+| 小狗呼叫动作（v0.2.1） | 小猫 | 宠物选择 |
 | --- | --- | --- |
-| ![小狗桌面预览](assets/images/screenshots/v025-home.png) | ![小猫桌面预览](assets/images/screenshots/cat.png) | ![宠物选择桌面预览](assets/images/screenshots/hugo-choose-review.png) |
+| ![小狗呼叫动作桌面预览（v0.2.1）](assets/images/screenshots/v021-dog-call.png) | ![小猫桌面预览](assets/images/screenshots/cat.png) | ![宠物选择桌面预览](assets/images/screenshots/hugo-choose-review.png) |
 
 以上为随项目提供的桌面预览，不是设备实拍。[Hugo 动作总览](assets/images/screenshots/hugo-v030-all-actions.png)。
 

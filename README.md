@@ -8,9 +8,9 @@ An offline virtual-pet application for CardputerZero. Care for a dog, a cat, or 
 
 ![Hugo desktop preview](assets/images/screenshots/hugo-v030-idle.png)
 
-| Dog | Cat | Pet selection |
+| Dog — call action (v0.2.1) | Cat | Pet selection |
 | --- | --- | --- |
-| ![Dog desktop preview](assets/images/screenshots/v025-home.png) | ![Cat desktop preview](assets/images/screenshots/cat.png) | ![Pet selection desktop preview](assets/images/screenshots/hugo-choose-review.png) |
+| ![Dog call action desktop preview (v0.2.1)](assets/images/screenshots/v021-dog-call.png) | ![Cat desktop preview](assets/images/screenshots/cat.png) | ![Pet selection desktop preview](assets/images/screenshots/hugo-choose-review.png) |
 
 These are included desktop previews, not photographs of the device. [Hugo action overview](assets/images/screenshots/hugo-v030-all-actions.png).
 
